@@ -1,5 +1,6 @@
 {
-  "appId": "com.toharspizza.pos",
-  "appName": "ToharsPizza",
-  "webDir": "dist"
+  "appId": "com.getcapacitor.myapp",
+  "appName": "pizza_shop",
+  "webDir": "dist",
+  "bundledWebRuntime": false
 }
